@@ -39,7 +39,7 @@ const About = () => {
         className="max-w-4xl w-full"
       >
         {/* Title */}
-        <h2 className="text-4xl font-bold mb-5 text-center flex flex-col items-center justify-center gap-3 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+        <h2 className="text-2xl md:text-3xl font-bold mb-5 text-center flex flex-col items-center justify-center gap-3 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
           ABOUT ME
           <div className="w-20 h-1 bg-gradient-to-r from-cyan-500 to-blue-500 mx-auto  mt-2" />
         </h2>

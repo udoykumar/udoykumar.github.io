@@ -23,7 +23,7 @@ const backend = [
 const Skills = () => {
   return (
     <section id="skills" className="py-10 ">
-      <h2 className="text-center text-3xl md:text-5xl font-bold mb-10 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+      <h2 className="text-center text-2xl md:text-3xl font-bold mb-10 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
         Skills
         <div className="w-20 h-1 bg-gradient-to-r from-cyan-500 to-blue-500 mx-auto mt-2" />
       </h2>
