@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin, FaDownload } from "react-icons/fa";
 import { TypeAnimation } from "react-type-animation"; // npm install react-type-animation
-import profilePic from "/public/pic.png";
+import profilePic from "../assets/pic.png";
 
 const Hero = () => {
   return (

@@ -1,31 +1,3 @@
-// import { useEffect, useRef } from "react";
-// import gsap from "gsap";
-
-// const About = () => {
-//   const ref = useRef();
-
-//   useEffect(() => {
-//     gsap.from(ref.current, {
-//       opacity: 0,
-//       y: 50,
-//       duration: 1,
-//       scrollTrigger: ref.current,
-//     });
-//   }, []);
-
-//   return (
-//     <section id="about" ref={ref} className="py-20 bg-base-200">
-//       <div className="max-w-4xl mx-auto px-6">
-//         <h2 className="text-3xl font-bold mb-4">About Me</h2>
-//         <p className="text-gray-600">
-//           I build modern, fast and user-friendly web applications using React
-//           ecosystem and modern UI frameworks.
-//         </p>
-//       </div>
-//     </section>
-//   );
-// };
-// export default About;
 import React from "react";
 import {
   FaGithub,
@@ -67,8 +39,9 @@ const About = () => {
         className="max-w-4xl w-full"
       >
         {/* Title */}
-        <h2 className="text-4xl font-bold mb-5 text-center flex items-center justify-center gap-3 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+        <h2 className="text-4xl font-bold mb-5 text-center flex flex-col items-center justify-center gap-3 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
           ABOUT ME
+          <div className="w-20 h-1 bg-gradient-to-r from-cyan-500 to-blue-500 mx-auto  mt-2" />
         </h2>
 
         {/* Card (DaisyUI style) */}
